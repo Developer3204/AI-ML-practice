@@ -12,7 +12,11 @@ This repository serves as a practice workspace for implementing, visualizing, an
 
 ## Models & Topics Covered
 
-Based on the latest commit, the notebook currently includes:
+Covers topics such as:
+* Ordinary Least Squares
+* Gradient Descent
+* Logistic Regression (Sigmoid and BCE)
+* Principal Component Analysis
 * K-Nearest Neighbors (KNN)
 * K-Means Clustering
 * Model testing and evaluation graphs
