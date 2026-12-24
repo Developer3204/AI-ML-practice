@@ -4,7 +4,7 @@ A Jupyter notebook repository containing code and graphs for multiple machine le
 
 ## Overview
 
-This repository serves as a practice workspace for implementing, visualizing, and testing various AI and machine learning algorithms.
+This repository serves as a practice workspace for implementing, visualizing, and testing various AI and machine learning algorithms. I use this notebook as practice, as I learn new machine learning concepts, I try to implement them in code in this notebook
 
 ## Contents
 
